@@ -1,5 +1,11 @@
 ## Hi there 👋
+Location: San Diego, California, USA
 
+My Favorite Fluorophore/Metal-Isotope: any non-tandem fluor
+
+Previous Coding Experience: a stats semester during my stint as a phd grad student
+
+What I Hope to Get From This Course: I hope to be able to broaden my toolkit for analyzing flow data, especially quantifying cell proliferation and data visualization
 <!--
 **FlowCode26/FlowCode26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
